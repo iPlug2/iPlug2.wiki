@@ -1,11 +1,11 @@
-* install emscripten 1.38.28-64bit. Only currently working with mac/linux or windows subsystem for linux
+* install emscripten. Only currently working with mac/linux or windows subsystem for linux
 
 ```
 cd ~
 git clone https://github.com/emscripten-core/emsdk.git
 cd emsdk  
-./emsdk install sdk-1.38.28-64bit  
-./emsdk activate sdk-1.38.28-64bit  
+./emsdk install latest  
+./emsdk activate latest  
 source ./emsdk_env.sh
 ```
 
