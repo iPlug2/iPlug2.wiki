@@ -12,6 +12,7 @@
 * Limited API
   * Gradients limited to two stop only and poor quality
   * No dashed stroke
+* Fonts Glyphs wiggle on resize 
 
 # IGRAPHICS_CAIRO
 
