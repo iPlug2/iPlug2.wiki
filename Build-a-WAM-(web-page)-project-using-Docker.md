@@ -18,4 +18,4 @@ An example of how to run the script on windows in Powershell: ```docker run --rm
 
 If it builds successfully you can then serve the contents of the build-web directory, e.g. using python's SimpleHTTPServer:
 
-```C:\Users\oli\Dev\iPlug2\Examples\IPlugEffect\build-web> python -m SimpleHTTPServer```
+```C:\iPlug2\Examples\IPlugEffect\build-web> python -m SimpleHTTPServer```
