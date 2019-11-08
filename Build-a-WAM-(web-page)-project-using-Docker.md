@@ -14,8 +14,7 @@ Assuming you already have iPlug2 installed on your machine, the following instru
 
 * Now you can run the WAM build script for your project. This involves mapping the whole iPlug2 folder to a path in the docker container. You need to have permissions for that folder. On Windows you may need to give the "Users" group permissions for the iPlug2 folder [https://github.com/docker/for-win/issues/3385#issuecomment-501931980](see here for instructions).
 
-An example of how to run the script on windows in Powershell:
-```docker run --rm -v C:\iPlug2\:/z trzeci/emscripten /bin/bash -c "cd Examples/IPlugEffect/scripts;./makedist-web.sh off"```
+An example of how to run the script on windows in Powershell: ```docker run --rm -v C:\iPlug2\:/z trzeci/emscripten /bin/bash -c "cd Examples/IPlugEffect/scripts;./makedist-web.sh off" ```
 
 If it builds successfully you can then serve the contents of the build-web directory, e.g. using python's SimpleHTTPServer:
 
