@@ -1,5 +1,3 @@
-# Instructions to build a Web Audio Module (WAM) using Docker
-
 [emscripten](https://emscripten.org/) is the magic compiler tool-chain that we can use to compile a C++ iPlug project to Web Assembly (WASM), and to spit out an HTML page that can run on the Web. You can install emscripten directly on your computer, but it's quite a big and complicated tool-chain. An easier way to use it is to run it via a [ready-made docker container](https://hub.docker.com/r/trzeci/emscripten/), which is encapsulated from the rest of your system. 
 
 iPlug 2's example projects come with a bash shell script to build a WAM that requires a *nix shell environment, like linux or macOS (it's not set up to work with the windows command line). If you want to build WAMs on Windows, Docker is a good way to do it. You can also install the windows subsystem for linux.
