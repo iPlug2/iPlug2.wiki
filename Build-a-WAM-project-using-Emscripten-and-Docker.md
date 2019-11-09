@@ -1,4 +1,4 @@
-[emscripten](https://emscripten.org/) is the magic compiler tool-chain that we can use to compile a C++ iPlug project to Web Assembly (WASM), and to spit out a folder with an HTML page that can run on the Web. You can install emscripten from source directly on your computer, but it's quite a big and complicated tool-chain. An easier way to use it is to run it via a [ready-made docker container](https://hub.docker.com/r/trzeci/emscripten/), which is encapsulated from the rest of your system*.
+[emscripten](https://emscripten.org/) is the magic compiler tool-chain that we can use to compile a C++ iPlug project to Web Assembly (WASM), and to spit out a folder with an HTML page that can run on the Web. You can install emscripten from source directly on your computer, but it's quite a big and complicated tool-chain. An easier way to use it is to run it via a [ready-made docker container](https://hub.docker.com/r/trzeci/emscripten/), which is encapsulated from the rest of your system[^1].
 
 iPlug 2's example projects come with a bash shell script to build a WAM that requires a *nix shell environment, like linux or macOS (it's not set up to work with the windows command prompt or powershell). If you want to build WAMs on Windows, Docker is a good way to do it. Another option is to install the windows subsystem for linux. This tutorial is about using Docker.
 
@@ -34,4 +34,4 @@ And then visit the site in the browser at localhost
 
 ```http://127.0.0.1:8000/```
 
-* The only downside to this, is that certain tools such as emrun, (which is a utility to launch different browsers and serve the compiled HTML/WASM content) do not work well in the docker container.
+[^1] The only downside to this, is that certain tools such as emrun, (which is a utility to launch different browsers and serve the compiled HTML/WASM content) do not work well in the docker container.
