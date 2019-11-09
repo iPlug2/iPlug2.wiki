@@ -14,11 +14,7 @@ Assuming you already have iPlug2 installed on your machine, the following instru
 
 An example of how to run the script on windows in Powershell: 
 
-```docker run --rm 
--v C:\iPlug2\:/z 
-trzeci/emscripten 
-/bin/bash -c 
-"cd Examples/IPlugEffect/scripts;./makedist-web.sh off" ```
+```docker run --rm -v C:\iPlug2\:/z trzeci/emscripten /bin/bash -c "cd Examples/IPlugEffect/scripts;./makedist-web.sh off"```
 
 If it builds successfully you can then serve the contents of the build-web directory. There are several lightweight server tools you can use for this. We will use python's SimpleHTTPServer. You need to make sure your server can serve the WASM mime type. We can do that with a small python script to configure SimpleHTTPServer:
 
