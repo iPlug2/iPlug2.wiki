@@ -18,14 +18,20 @@ If it builds successfully you can then serve the contents of the build-web direc
 
 save this as run_server.py (inside build-web folder)
 
-```import BaseHTTPServer, SimpleHTTPServer
+```
+import BaseHTTPServer, SimpleHTTPServer
 SimpleHTTPServer.SimpleHTTPRequestHandler.extensions_map['.wasm'] = 'application/wasm'
 port = 8000
 httpd = BaseHTTPServer.HTTPServer(('localhost', 8000), SimpleHTTPServer.SimpleHTTPRequestHandler)
-httpd.serve_forever()```
+httpd.serve_forever()
+```
+
+then run it like so...
 
 ```C:\iPlug2\Examples\IPlugEffect\build-web> python run_server.py```
 
-And then visit the site in the browser at localhost ```http://127.0.0.1:8000/```
+And then visit the site in the browser at localhost 
+
+```http://127.0.0.1:8000/```
 
 * The only downside to this, is that certain tools such as emrun, (which is a utility to launch different browsers and serve the compiled HTML/WASM content) do not work well in the docker container.
