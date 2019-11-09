@@ -1,6 +1,6 @@
-[emscripten](https://emscripten.org/) is the magic compiler tool-chain that we can use to compile a C++ iPlug project to Web Assembly (WASM), and to spit out an HTML page that can run on the Web. You can install emscripten directly on your computer, but it's quite a big and complicated tool-chain. An easier way to use it is to run it via a [ready-made docker container](https://hub.docker.com/r/trzeci/emscripten/), which is encapsulated from the rest of your system. 
+[emscripten](https://emscripten.org/) is the magic compiler tool-chain that we can use to compile a C++ iPlug project to Web Assembly (WASM), and to spit out a folder with an HTML page that can run on the Web. You can install emscripten from source directly on your computer, but it's quite a big and complicated tool-chain. An easier way to use it is to run it via a [ready-made docker container](https://hub.docker.com/r/trzeci/emscripten/), which is encapsulated from the rest of your system*.
 
-iPlug 2's example projects come with a bash shell script to build a WAM that requires a *nix shell environment, like linux or macOS (it's not set up to work with the windows command line). If you want to build WAMs on Windows, Docker is a good way to do it. Another option is to install the windows subsystem for linux.
+iPlug 2's example projects come with a bash shell script to build a WAM that requires a *nix shell environment, like linux or macOS (it's not set up to work with the windows command prompt or powershell). If you want to build WAMs on Windows, Docker is a good way to do it. Another option is to install the windows subsystem for linux. This tutorial is about using Docker.
 
 Assuming you already have iPlug2 installed on your machine, the following instructions should be enough to compile an example:
 
@@ -14,8 +14,18 @@ Assuming you already have iPlug2 installed on your machine, the following instru
 
 An example of how to run the script on windows in Powershell: ```docker run --rm -v C:\iPlug2\:/z trzeci/emscripten /bin/bash -c "cd Examples/IPlugEffect/scripts;./makedist-web.sh off" ```
 
-If it builds successfully you can then serve the contents of the build-web directory, e.g. using python's SimpleHTTPServer:
+If it builds successfully you can then serve the contents of the build-web directory. There are several lightweight server tools you can use for this. We will use python's SimpleHTTPServer. You need to make sure your server can serve the WASM mime type. We can do that with a small python script to configure SimpleHTTPServer:
 
-```C:\iPlug2\Examples\IPlugEffect\build-web> python -m SimpleHTTPServer```
+save this as run_server.py (inside build-web folder)
+
+```import BaseHTTPServer, SimpleHTTPServer
+SimpleHTTPServer.SimpleHTTPRequestHandler.extensions_map['.wasm'] = 'application/wasm'
+port = 8000
+httpd = BaseHTTPServer.HTTPServer(('localhost', 8000), SimpleHTTPServer.SimpleHTTPRequestHandler)
+httpd.serve_forever()```
+
+```C:\iPlug2\Examples\IPlugEffect\build-web> python run_server.py```
 
 And then visit the site in the browser at localhost ```http://127.0.0.1:8000/```
+
+* The only downside to this, is that certain tools such as emrun, (which is a utility to launch different browsers and serve the compiled HTML/WASM content) do not work well in the docker container.
