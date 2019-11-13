@@ -1,3 +1,4 @@
+# Why do I see IPLUG_EDITOR   IPLUG_DSP guards in the examples?
 iPlug2 allows building of plug-ins where the DSP and Editor/GUI parts are separated. This approach is necessary for some formats, in particular building Web Audio Modules, but it's also an option for VST3. By "separated", we mean the DSP might be running in an isolated process or sandbox, and the Editor/GUI in another. That means that you cannot "get a pointer" to one from another. In the DSP part, you can't directly access the memory address of a GUI control, and in the GUI, you can't directly get access to the memory address of data that is needed by the audio processing code. 
 
 One of iPlug's strong points is the small amount of code required to implement a plugin. TBC...
