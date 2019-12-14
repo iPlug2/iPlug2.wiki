@@ -32,6 +32,7 @@
 * Large dependency
 * GPU backends use a lot of memory
 * Limited support for compressed textures
+* Doesn't officially support 32 bit 
 
 # IGRAPHICS_CAIRO
 
