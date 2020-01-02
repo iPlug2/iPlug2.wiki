@@ -30,6 +30,7 @@
 ## Not so good things
 * Complicated to build (uses GN/ninja)
 * Large dependency
+* Plug-in binaries end up being much bigger
 * GPU backends use a lot of memory
 * Limited support for compressed textures
 * Doesn't officially support 32 bit 
