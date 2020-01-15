@@ -1,4 +1,4 @@
-##Welcome to the iPlug2 wiki!
+## Welcome to the iPlug2 wiki!
 
 iPlug2 is a work in progress and documentation is sadly at the back of the queue.
 
