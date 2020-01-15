@@ -18,7 +18,7 @@
 * JANK on resize due to framebuffer update
 * SVG drawing can look bad at small sizes (see e.g. tiger)
 
-# IGRAPHICS_SKIA
+# IGRAPHICS_SKIA (recommended)
 ## Good things
 * Fast software back-end but also GL & METAL backends
 * Software back-end is light on memory
