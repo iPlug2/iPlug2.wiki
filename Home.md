@@ -6,7 +6,7 @@ Here are some links to other places where you can find info...
 
 [iPlug 2 API docs](https://iplug2.github.io/iPlug2)
 
-[Skia API docs](https://skia-doc.commondatastorage.googleapis.com/doxygen/doxygen/html/index.html)
+[Skia API docs](https://skia.org/user/api/)
 
 [Steinberg's VST3 docs](https://steinbergmedia.github.io/vst3_doc/vstinterfaces/index.html)
 
