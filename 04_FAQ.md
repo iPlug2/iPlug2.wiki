@@ -6,6 +6,13 @@ The main developers @olilarkin and @alexharker did not have time to focus on the
 
 No. The more developers trying to make things work with iPlug2, the more testing we have and the quicker we can become "production ready". Let's face it - good plug-ins take a long time to make. If you start a project now with iPlug2, by the time you are at a point when you can think about releasing something, things should have moved along.
 
+### Where are the main issues?
+
+- Multi-touch support will be added
+- IControls library - in particular IVControls signatures may change a bit, and IVSliderBase, IVKnobBase
+- State serialization may change a bit - this can be problematic if you start making presets, and then we change something it will cause you pain.
+- Check the issues, branches and PRs, and Projects page for an overview of the work
+
 ### How can I help?
 
 You can help us by reporting issues, fixing bugs, making pull requests, adding missing documentation. You can also really help by sponsoring the project (even just a small amount per month), because that means @olilarkin can spend less time doing other things to pay the bills.
