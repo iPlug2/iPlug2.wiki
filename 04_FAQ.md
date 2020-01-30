@@ -1,0 +1,12 @@
+### Why is iPlug2 not "production ready"?
+
+The main developers @olilarkin and @alexharker did not have time to focus on their own projects with iPlug2 yet. Releasing high quality products involves beta testing with end users which uncovers bugs and that has not yet taken place. Until that is done we cannot comfortably say it is "production ready", which means that iPlug2 is a bit of a "moving target", that may cause frustration if you think something is working in your plug-in project and then we change something that breaks it.
+
+### Does that mean I shouldn't use it?
+
+No. The more developers trying to make things work with iPlug2, the more testing we have and the quicker we can become "production ready". Let's face it - good plug-ins take a long time to make. If you start a project now with iPlug2, by the time you are at a point when you can think about releasing something, things should have moved along.
+
+### How can I help?
+
+You can help us by reporting issues, fixing bugs, making pull requests, adding missing documentation. You can also really help by sponsoring the project (even just a small amount per month), because that means @olilarkin can spend less time doing other things to pay the bills.
+
