@@ -11,7 +11,7 @@ No. The more developers trying to make things work with iPlug2, the more testing
 - Multi-touch support will be added
 - IControls library - in particular IVControls signatures may change a bit, and IVSliderBase, IVKnobBase
 - State serialization may change a bit - this can be problematic if you start making presets, and then we change something it will cause you pain.
-- Multi-bus (side-chain etc) and multi-channel plug-ins are not heavily tested
+- Multi-bus (side-chain etc) and multi-channel plug-ins are not heavily tested, and almost certainly 
 - Check the issues, branches and PRs, and Projects page for an overview of the work
 
 ### How can I help?
