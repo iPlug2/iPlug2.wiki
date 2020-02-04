@@ -17,6 +17,7 @@
 * Fonts are look blurry on resize on low DPI screens
 * JANK on resize due to framebuffer update
 * SVG drawing can look bad at small sizes (see e.g. tiger)
+* no longer maintained
 
 # IGRAPHICS_SKIA (recommended)
 ## Good things
