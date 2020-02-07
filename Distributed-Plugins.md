@@ -3,6 +3,6 @@ iPlug2 allows building of plug-ins where the DSP and Editor/GUI parts are separa
 
 If you are not interested in building a WAM and you don't like seeing #ifdef IPLUG_EDITOR etc in your code, you can delete the guards to make your code clearer.
 
-For distributed VST3 plug-ins the VST3 Controller is compiled with IPLUG_EDITOR set as a static library. By default compilation will fail because when the library is linked with the VST3 Processor there will be conflicting symbols. To solve this you can replace all occurrences of the class name in your main .h and .cpp file with a preprocessor macro. To do this for IPlugEffect, we could change all occurences of e.g. IPlugEffect to PLUG_CLASS_NAME, which will be modified when building the VST3 Controller library. 
+For distributed VST3 plug-ins the VST3 Controller is compiled as a static library with IPLUG_EDITOR set. By default compilation will fail because when the library is linked with the VST3 Processor there will be conflicting symbols. To solve this you can replace all occurrences of the class name in your main .h and .cpp file with a preprocessor macro. To do this for IPlugEffect, we could change all occurrences of e.g. IPlugEffect to PLUG_CLASS_NAME, which will be modified when building the VST3 Controller library. 
 
-Read more about "distributed" plug-ins in our [2018 WAC paper].(https://github.com/iPlug2/iPlug2/blob/master/Documentation/Papers/WAC2018.pdf)
+Read more about "distributed" plug-ins in our [2018 WAC paper](https://github.com/iPlug2/iPlug2/blob/master/Documentation/Papers/WAC2018.pdf).
