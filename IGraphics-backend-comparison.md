@@ -13,9 +13,9 @@
 * Limited API
   * Gradients limited to two stop only and poor quality
   * No dashed stroke
+  * Only clips to rectangles
 * Fonts Glyphs wiggle on resize
 * Fonts are look blurry on resize on low DPI screens
-* JANK on resize due to framebuffer update
 * SVG drawing can look bad at small sizes (see e.g. tiger)
 * no longer maintained
 
