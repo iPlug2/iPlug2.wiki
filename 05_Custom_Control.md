@@ -1,6 +1,6 @@
 To make a custom IControl, you just need to make a class that inherits IControl, and override some methods.
 
-Here is an example of a simple custom IControl, which just fills a red rectangle, that is the size of the control;
+Here is an example of a simple custom IControl, which just fills a red rectangle, that is the size of the control.
 
 ```
 #include "IControl.h"
