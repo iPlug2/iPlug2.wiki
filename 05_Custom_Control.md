@@ -2,7 +2,7 @@ To make a custom IControl, you just need to make a class that inherits IControl,
 
 Here is an example of a simple custom IControl, which just fills a red rectangle, that is the size of the control;
 
-`
+```
 #include "IControl.h"
 
 class MyControl : public IControl
@@ -15,7 +15,8 @@ public:
   void Draw(IGraphics& g) {
     g.FillRect(COLOR_RED, mRECT);
   }
-};`
+};
+```
 
 In order to attach the control to the graphics context, you need to call pGraphics->AttachControl() in the layout function.
 
