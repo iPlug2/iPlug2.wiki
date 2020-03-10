@@ -28,6 +28,7 @@
 * Good looking text and text layout utilities
 * Has its own SVG loader
 * Nice API
+* Very flexible path rendering (SkPath)
 ## Not so good things
 * Complicated to build (uses GN/ninja)
 * Large dependency
