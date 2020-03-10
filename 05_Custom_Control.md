@@ -18,7 +18,7 @@ public:
 };
 ```
 
-In order to attach the control to the graphics context, you need to call pGraphics->AttachControl() in the layout function. The instance of the control is created with the **new** keyword. The IGraphics context takes ownership of the control, so you don't need to call **delete** to free free the memory when the GUI is closed (that is done for you).
+In order to attach the control to the graphics context, you need to call pGraphics->AttachControl() in the layout function. The instance of the control is created with the **new** keyword. The IGraphics context takes ownership of the control, so you don't need to call **delete** to free the memory when the GUI is closed (that is done for you).
 
 `pGraphics->AttachControl(new MyControl(b.GetCentredInside(100)));`
 
