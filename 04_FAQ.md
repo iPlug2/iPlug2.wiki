@@ -1,3 +1,6 @@
+### What are the dependencies/licenses
+
+
 ### Why is iPlug2 not "production ready"?
 
 The main developers @olilarkin and @alexharker did not have time to focus on their own projects with iPlug2 yet. Releasing high quality products involves beta testing with end users which uncovers bugs and that has not yet taken place. Until that is done we cannot comfortably say it is "production ready". Also some APIs are not finalised which means that iPlug2 is a bit of a "moving target", that may cause frustration if you think something is working in your plug-in project and then we change something that breaks it.
