@@ -1,5 +1,3 @@
-# About the project level preprocessor macros
-
 iPlug2 uses pre-processor macros to select certain APIs and functionality at compile time. The following macros can be defined at project level (in the visual studio .props file, Xcode .xcconfig file). 
 
 ## IPlug
