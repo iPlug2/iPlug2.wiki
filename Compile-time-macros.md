@@ -9,11 +9,11 @@ iPlug2 uses pre-processor macros to select certain APIs and functionality at com
 
 ## IGraphics
 * NO_IGRAPHICS: define this to build your plug-in without IGraphics UI.
-* IGRAPHICS_LICE: (default) define this in order to build your plug-in using LICE as the drawing API
-* IGRAPHICS_CAIRO: define this in order to build your plug-in using CAIRO as the drawing API
-* IGRAPHICS_NANOVG: define this in order to build your plug-in using 9 avg as the drawing API
-* IGRAPHICS_AGG: define this in order to build your plug-in using Anti-Grain Geometry as the drawing API
 * IGRAPHICS_SKIA: define this in order to build your plug-in using Skia as the drawing API
+* IGRAPHICS_NANOVG: (default) define this in order to build your plug-in using 9 avg as the drawing API
+* IGRAPHICS_LICE: define this in order to build your plug-in using LICE as the drawing API
+* IGRAPHICS_CAIRO: define this in order to build your plug-in using CAIRO as the drawing API
+* IGRAPHICS_AGG: define this in order to build your plug-in using Anti-Grain Geometry as the drawing API
 
 * IGRAPHICS_GL | IGRAPHICS_METAL | IGRAPHICS_CPU
 
