@@ -1,19 +1,21 @@
 iPlug2 uses pre-processor macros to select certain APIs and functionality at compile time. The following macros can be defined at project level (in the visual studio .props file, Xcode .xcconfig file). 
 
 ## IPlug
-* VST_API | VST3_API | AU_API | AUV3_API | AAX_API | APP_API | WAM_API | WEB_API | VST3C_API | VST3P_API
+* VST_API | VST3_API | AU_API | AUV3_API | AAX_API | APP_API | WAM_API | WEB_API | VST3C_API | VST3P_API: These macros are used to determine which kind of plug-in is built.
 * IPLUG1_COMPATIBILITY: if you're upgrading an existing product, you should define this so that compatibility is maintained (not defined by default)
-* PARAMS_MUTEX: lock a mutex when accessing mParams
-
+* PARAMS_MUTEX: lock a mutex when accessing IEditorDelegate::mParams
+* SAMPLE_TYPE_FLOAT: if you define this the typedef *sample* will be a single precision float
+* IDLE_TIMER_RATE: define this to change the rate of the "OnIdle()" timer. Default is 20 ms, but you may want to slow it down, redefine like "IDLE_TIMER_RATE=50"
+* CUSTOM_BUSTYPE_FUNC: define this and add your own implementation of GetAPIBusTypeForChannelIOConfig() to force specific interpretations of channel count to API bus type "e.g. 6 channels = 5.1 bus" 
 ***
 
 ## IGraphics
 * NO_IGRAPHICS: define this to build your plug-in without IGraphics UI.
-* IGRAPHICS_NANOVG: (default) define this in order to build your plug-in using nanovg as the drawing API
-* IGRAPHICS_SKIA: define this in order to build your plug-in using Skia as the drawing API
-* IGRAPHICS_LICE: define this in order to build your plug-in using LICE as the drawing API
-* IGRAPHICS_CAIRO: define this in order to build your plug-in using CAIRO as the drawing API
-* IGRAPHICS_AGG: define this in order to build your plug-in using Anti-Grain Geometry as the drawing API
+* IGRAPHICS_NANOVG: (default) use NanoVG as the IGraphics backend drawing API
+* IGRAPHICS_SKIA: use Skia as the IGraphics backend drawing API
+* IGRAPHICS_LICE: use LICE as the IGraphics backend drawing API
+* IGRAPHICS_CAIRO: use CAIRO as the IGraphics backend drawing API
+* IGRAPHICS_AGG: use Anti-Grain Geometry as the IGraphics backend drawing API
 
 * IGRAPHICS_GL | IGRAPHICS_METAL | IGRAPHICS_CPU
 
