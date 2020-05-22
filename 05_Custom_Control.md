@@ -29,9 +29,7 @@ class MyControl : public IControl
 {
 public:
   MyControl(const IRECT& bounds)
-  : IControl(bounds)
-  , mColor(COLOR_RED) {
-  }
+  : IControl(bounds){}
 
   void Draw(IGraphics& g) override {
     g.FillRect(mColor, mRECT);
@@ -43,6 +41,6 @@ public:
   }
 
 private:
-  IColor mColor;
+  IColor mColor = COLOR_RED;
 };
 ```
