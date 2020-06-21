@@ -1,5 +1,3 @@
-# Getting started - Windows
-
 ## Requirements
 
 You should have at least a basic knowledge of C++, familiarity with git version control and be reasonably comfortable using the command line/terminal.
