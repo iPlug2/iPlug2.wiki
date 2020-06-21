@@ -110,6 +110,6 @@ $ cd iPlug2/Examples/MyNewPlugin
 $ start MyNewPlugin.sln
 ```
 
-It's important that the project has the same relationship to the rest of the iPlug2 source code, but it doesn't have to be in the Examples folder. Typically for my own projects I make a folder parallel to **Examples** called **Projects**. 
+It's important that the project has the same relationship to the rest of the iPlug2 source code, but it doesn't have to be in the **Examples** folder. Typically for my own projects I make a folder parallel to **Examples** called **Projects**. 
 
 You now know the basics of setting up iPlug2 on Windows :-)
