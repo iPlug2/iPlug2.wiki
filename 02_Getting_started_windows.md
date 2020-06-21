@@ -39,7 +39,7 @@ $ cd iPlug2/Dependencies/IPlug
 $ ./download-iplug-libs.sh
 ```
 
-The last command executes the script to download the VST3 SDK and put it in the correct place.
+The last line executes the script to download the VST3 SDK and put it in the correct place.
 Whilst we are here, we can also download some pre-built static libraries using another script, that may be useful at a later stage (for example if you want to try and use a [different graphics-backend](https://github.com/iPlug2/iPlug2/wiki/03_Switching_graphics) than the default).
 
 ```
@@ -52,7 +52,7 @@ Note that the dependencies folders include README.md files which explain the con
 
 ## Compile an example project
 
-The **Examples** folder contains many projects that you should now be able to compile. Let's open and compile the IPlugInstrument Example.
+The **Examples** folder contains many projects that you should now be able to compile. Let's open and compile the IPlugInstrument example.
 
 ```
 oli@BEAST MSYS ~/Dev
@@ -66,7 +66,7 @@ Now you have built the app, try building a VST3 plug-in. Right-click **IPlugInst
 
 Navigate to `C:\Program Files\Common Files\VST3` in explorer and right click, selecting "Properties". On the "Security" tab, give the group "Users" full control. Hopefully now you can build the VST3 project and it will launch Reaper, loading a project including the plug-in.
 
-Before we move on to making our own project, let's tweak the IPlugInstrument code slightly to prove we are building the plugin. Expand the **IPlugInstrument-vst3** project in the solution explorer, and double click **IPlugInstrument.cpp** to view it in the code editor. Find the plug-in constructor, which is the block of code towards the top of the file starting with `IPlugInstrument::IPlugInstrument(const InstanceInfo& info){ /* ... */ }`. The plug-in constructor is where your IPlug plugin C++ class gets created. Lots of initialisation happens here, including setting up parameters, presets and laying out the user interface. Let's change the background color from gray to white.
+Before we move on to making our own project, let's tweak the IPlugInstrument code slightly to prove we are building the plugin. Expand the **IPlugInstrument-vst3** project in the solution explorer, and double click **IPlugInstrument.cpp** to view it in the code editor. Find the plug-in constructor, which is the block of code towards the top of the file starting with `IPlugInstrument::IPlugInstrument(const InstanceInfo& info){ /* ... */ }`. The plug-in constructor is where your IPlug plug-in C++ class gets created. Lots of initialisation happens here, including setting up parameters, presets and laying out the user interface. Let's change the background color from gray to white.
 
 Find the following line of code (around line 27):
  
