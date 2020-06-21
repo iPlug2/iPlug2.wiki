@@ -60,13 +60,21 @@ $ cd iPlug2/Examples/IPlugInstrument
 $ start IPlugInstrument.sln
 ```
 
-This will open the Visual Studio Solution, which encapsulates four "Projects" for the different plug-in formats that are supported on Windows. To start, let's build the **IPlugInstrument-app** project, which is a standalone application with audio and MIDI I/O. Right-click IPlugInstrument-app in the "Solution Explorer" and select "Set as Startup Project" - it should turn bold. This means that when you click the build/debug button, this project will be built. Now select "x64" from the "Solution Platforms" menu (instead of Win32) in order to build for the x64 architecture. Now click the green play button or press F5 to build and debug the app. Hopefully it builds smoothly and you see the interface on the screen. You may need to change the Audio/MIDI settings in the preferences dialog in order to be able to play/hear anything. 
+This will open the Visual Studio Solution, which encapsulates four "Projects" for the different plug-in formats that are supported on Windows. To start, let's build the **IPlugInstrument-app** project, which is a standalone application with audio and MIDI I/O. Right-click **IPlugInstrument-app** in the "Solution Explorer" and select "Set as Startup Project" - it should turn bold. This means that when you click the build/debug button, this project will be built. Now select "x64" from the "Solution Platforms" menu (instead of Win32) in order to build for the x64 architecture. Now click the green play button or press F5 to build and debug the app. Hopefully it builds smoothly and you see the interface on the screen. You may need to change the Audio/MIDI settings in the preferences dialog in order to be able to play/hear anything. 
 
 Now you have built the app, try building a VST3 plug-in. Right-click **IPlugInstrument-vst3** in the "Solution Explorer" and select "Set as Startup Project" - it should turn bold. Now you can build the VST3, and it should launch Reaper, but first, you may need to give yourself write permissions for your VST3 plug-ins folder - otherwise the build will fail when it tries to copy the new plug-in into place.
 
 Navigate to `C:\Program Files\Common Files\VST3` in explorer and right click, selecting "Properties". On the "Security" tab, give the group "Users" full control. Hopefully now you can build the VST3 project and it will launch Reaper, loading a project including the plug-in.
 
-Before we move on to making our own project, let's tweak the IPlugInstrument code slightly to prove we are building the plugin. Expand the **IPlugInstrument-vst3** project in the solution explorer, and double click **IPlugInstrument.cpp** to view it in the code editor. Find the plug-in constructor, which is the block of code towards the top of the file starting with `IPlugInstrument::IPlugInstrument(const InstanceInfo& info){ /* ... */ }`. The plug-in constructor is where your IPlug plug-in C++ class gets created. Lots of initialisation happens here, including setting up parameters, presets and laying out the user interface. Let's change the background color from gray to white.
+**OPTIONAL:** If you want to debug with a host other than Reaper, you need update the file `iPlug2\common-win.props` which contains global configuration data that is shared by all the Visual Studio projects. There is a script to help you modify this file in order to select some from some common DAWs. You can choose different options for 32 bit and 64 bit debugging.
+
+```
+oli@BEAST MSYS ~/Dev
+$ cd iPlug2/Scripts
+$ python select_host.py
+```
+
+Before we move on to making our own project, let's tweak the **IPlugInstrument** code slightly to prove we are building the plugin. Expand the **IPlugInstrument-vst3** project in the solution explorer, and double click **IPlugInstrument.cpp** to view it in the code editor. Find the plug-in constructor, which is the block of code towards the top of the file starting with `IPlugInstrument::IPlugInstrument(const InstanceInfo& info){ /* ... */ }`. The plug-in constructor is where your IPlug plug-in C++ class gets created. Lots of initialisation happens here, including setting up parameters, presets and laying out the user interface. Let's change the background color from gray to white.
 
 Find the following line of code (around line 27):
  
@@ -90,7 +98,7 @@ $ cd iPlug2/Examples
 python duplicate.py IPlugEffect MyNewPlugin MyManufacturerName
 ```
     
-Now we have a new folder **MyNewPlugin**, with Visual Studio projects (and Xcode projects for mac) already set up so we can compile straight away. Before we do that though, lets initialise a git repository for our new project, add all the files and make an initial commit.
+Now we have a new folder **MyNewPlugin**, with Visual Studio projects (and Xcode projects for mac) already set up so we can compile straight away. Before we do that though, let's initialise a git repository for our new project, add all the files and make an initial commit.
 
 ```
 oli@BEAST MSYS ~/Dev
