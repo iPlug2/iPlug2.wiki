@@ -13,7 +13,7 @@ You need to have the followings hardware/tools installed:
 
 Other useful tools are:
 
-- [Visual Studio Code](https://code.visualstudio.com) - A text editor that can be useful in addition to Visual Studio Community
+- [Visual Studio Code](https://code.visualstudio.com) - A text editor that can be useful in addition to Xcode
 - [Reaper](https://www.reaper.fm) - You will need a DAW in which to test plug-ins that you build
 
 ## Set up your development environment
