@@ -82,7 +82,7 @@ Now rebuild the project and you should see that the background has changed to wh
 
 All the iPlug2 example projects can be used as templates for new projects. A python script "duplicate.py" is used to clone a project folder doing a multi-file find and replace to change all occurrences of the template name with the new name.
 
-In this case, we will create project called **MyNewPlugin** based on the **IPlugEffect** project, which is the simplest iPlug2 example - just a volume control. The following commands can be used to do that. You can replace MyManufacturerName with your company name, which should not include spaces.
+In this case, we will create project called **MyNewPlugin** based on the **IPlugEffect** project, which is the simplest iPlug2 example - just a volume control. The following commands can be used to do that. You can replace **MyManufacturerName** with your company name, which should not include spaces.
 
 ```
 oli@BEAST MSYS ~/Dev
@@ -90,7 +90,7 @@ $ cd iPlug2/Examples
 python duplicate.py IPlugEffect MyNewPlugin MyManufacturerName
 ```
     
-Now we have a new folder MyNewPlugin, with Visual Studio projects (and Xcode projects for mac) already set up so we can compile straight away. Before we do that though, lets initialise a git repository for our new project, add all the files and make an initial commit.
+Now we have a new folder **MyNewPlugin**, with Visual Studio projects (and Xcode projects for mac) already set up so we can compile straight away. Before we do that though, lets initialise a git repository for our new project, add all the files and make an initial commit.
 
 ```
 oli@BEAST MSYS ~/Dev
@@ -110,6 +110,6 @@ $ cd iPlug2/Examples/MyNewPlugin
 $ start MyNewPlugin.sln
 ```
 
-It's important that the project has the same relationship to the rest of the iPlug2 source code, but it doesn't have to be in the Examples folder. Typically for my own projects I make a folder parallel to Examples called Projects. 
+It's important that the project has the same relationship to the rest of the iPlug2 source code, but it doesn't have to be in the Examples folder. Typically for my own projects I make a folder parallel to **Examples** called **Projects**. 
 
 You now know the basics of setting up iPlug2 on Windows :-)
