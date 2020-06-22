@@ -2,6 +2,12 @@
 
 iPlug2 is a work in progress and documentation is sadly at the back of the queue.
 
+If you're new to iPlug2, why not start with one of the getting started tutorials for [macOS](https://github.com/iPlug2/iPlug2/wiki/01_Getting_started_mac_ios) or [Windows](https://github.com/iPlug2/iPlug2/wiki/01_Getting_started_windows).
+
+
+***
+
+
 Here are some links to other places where you can find info...
 
 [iPlug 2 API docs](https://iplug2.github.io/iPlug2)
