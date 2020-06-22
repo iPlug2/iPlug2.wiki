@@ -5,7 +5,7 @@ You should have at least a basic knowledge of C++, familiarity with git version 
 You need to have the followings hardware/tools installed:
  
 - a real mac running macOS 10.13+ (YMMV). Virtual Machines aren't recommended, since GPU acceleration and audio will be emulated.
-- an iOS device running iOS 10.11+ (YMMMV). If you want to develop for iOS.
+- an iOS device running iOS 10.11+ (YMMV). If you want to develop for iOS.
 - [Xcode 10 or higher](https://apps.apple.com/gb/app/xcode/id497799835?mt=12)
 - [Latest Git for macOS](https://git-scm.com)
 - [An Apple developer account]( https://developer.apple.com). This is essential nowadays, for [notarizing](https://developer.apple.com/documentation/xcode/notarizing_macos_software_before_distribution?language=objc)
