@@ -24,7 +24,7 @@ Personally I like to keep my programming projects in a sub-folder of my macOS us
 
 `/Users/oli/Dev/iPlug2`
 
-The exact path is not important, but I'd advise a short path if possible without any spaces in the folder names. In order to set up iPlug2 in this location, first create the `Dev` folder in Finder. You can now clone the iPlug2 repo using git. You can also download a .zip from master branch file from [here](https://github.com/iPlug2/iPlug2/archive/master.zip), but it's recommended that you use clone using git in order to easily stay up to date with upstream changes.
+The exact path is not important, but I'd advise a short path if possible without any spaces in the folder names. In order to set up iPlug2 in this location, first create the `Dev` folder in Finder. You can now clone the iPlug2 repo using git. You can also download a .zip file from [here](https://github.com/iPlug2/iPlug2/archive/master.zip), but it's recommended that you clone using git in order to easily stay up to date with upstream changes.
 
 ```
 $ git clone https://github.com/iPlug2/iPlug2.git
