@@ -24,7 +24,7 @@ Personally I like to keep my programming projects in a sub-folder of my Windows 
 
 The exact path is not important, but I'd advise a short path if possible without any spaces in the folder names. In order to set up iPlug2 in this location, first create the `Dev` folder in Explorer. On Windows there are multiple types of terminal/shell that can be used (Command Prompt, PowerShell and Git-Bash). Since git originates from the Linux world, it's often better to use it with the Git-Bash shell which uses unix commands and syntax. In iPlug2 bash shell scripts are used since they can work on macOS and Windows via Git-Bash. To create a Git-Bash terminal right click in the Dev folder in Explorer and Select **Git Bash here** (you need to have enabled shell-integration when you installed Git For Windows).
 
-You can now clone the iPlug2 repo using git. You can also download a .zip from master branch file from [here](https://github.com/iPlug2/iPlug2/archive/master.zip), but it's recommended that you use clone using git in order to easily stay up to date with upstream changes.
+You can now clone the iPlug2 repo using git. You can also download a .zip file from [here](https://github.com/iPlug2/iPlug2/archive/master.zip), but it's recommended that you clone using git in order to easily stay up to date with upstream changes.
 
 ```
 oli@BEAST MSYS ~/Dev
