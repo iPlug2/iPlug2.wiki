@@ -4,12 +4,12 @@
 * Fast (GPU accelerated)
 * Very lightweight dependency
 * Allows using shaders, integration of GL drawing etc
-* Metal and GL/GLES backends
+* Metal and GL/GLES back-ends
 * Works on iOS
 * Metal back end can be used on iOS with e.g. MTKTextureLoader and compressed textures
 ## Not so good things
 * Uses a lot of memory, especially on Windows
-* GPU drivers vary a lot (MTL backend doesn't work on macOS < 10.11, GL support on windows is flaky)
+* GPU drivers vary a lot (MTL back-end doesn't work on macOS < 10.11, GL support on windows is flaky)
 * Limited API
   * Gradients limited to two stop only and poor quality
   * No dashed stroke
@@ -21,7 +21,7 @@
 
 # IGRAPHICS_SKIA (recommended)
 ## Good things
-* Fast software back-end but also GL & METAL backends
+* Fast software back-end but also GL & METAL back-ends
 * Software back-end is light on memory
 * Continually being updated by Google (used in chromium, android, flutter)
 * Comprehensive APIs
@@ -33,9 +33,8 @@
 * Complicated to build (uses GN/ninja)
 * Large dependency
 * Plug-in binaries end up being much bigger
-* GPU backends use a lot of memory
+* GPU back-ends use a lot of memory
 * Limited support for compressed textures
-* Doesn't officially support 32 bit 
 
 # IGRAPHICS_CAIRO
 
