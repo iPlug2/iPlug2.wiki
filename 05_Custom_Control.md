@@ -37,7 +37,7 @@ public:
 
   void OnMouseDown(float x, float y, const IMouseMod& mod) override {
     mColor = IColor::GetRandomColor();
-    SetDirty();
+    SetDirty(false); // passing false as the argument here means "don't update associated parameter or trigger action function"
   }
 
 private:
