@@ -9,7 +9,7 @@ You need to have the followings hardware/tools installed:
 - [Xcode 10 or higher](https://apps.apple.com/gb/app/xcode/id497799835?mt=12)
 - [Latest Git for macOS](https://git-scm.com)
 - [An Apple developer account]( https://developer.apple.com). This is essential nowadays, for [notarizing](https://developer.apple.com/documentation/xcode/notarizing_macos_software_before_distribution?language=objc)
-- [Python 3.x](https://www.python.org) - should also work with built in python
+- [Python 3.x](https://www.python.org)
 
 Other useful tools are:
 
@@ -34,7 +34,7 @@ After it has checked-out the repository you will have the iPlug2 folder with the
 
 ```
 $ cd iPlug2/Dependencies/IPlug
-$ ./download-iplug-libs.sh
+$ ./download-iplug-sdks.sh
 ```
 
 The last line executes the script to download the VST3 SDK and put it in the correct place.
