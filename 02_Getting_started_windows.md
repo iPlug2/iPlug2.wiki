@@ -36,7 +36,7 @@ After it has checked-out the repository you will have the iPlug2 folder with the
 ```
 oli@BEAST MSYS ~/Dev
 $ cd iPlug2/Dependencies/IPlug
-$ ./download-iplug-libs.sh
+$ ./download-iplug-sdks.sh
 ```
 
 The last line executes the script to download the VST3 SDK and put it in the correct place.
