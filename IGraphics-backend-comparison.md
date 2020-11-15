@@ -35,18 +35,3 @@
 * Plug-in binaries end up being much bigger
 * GPU back-ends use a lot of memory
 * Limited support for compressed textures
-
-# IGRAPHICS_CAIRO
-
-## Good things
-* Quite fast for a software renderer
-* Looks very good
-* Full featured API
-* Light on memory
-* Nice API
-* Fonts look good
-## Not so good things
-* Hard to build, especially on windows
-* Reasonably large dependency
-* Not so fast for 60FPS animations on HiDPI screen
-* No out of the box iOS support
