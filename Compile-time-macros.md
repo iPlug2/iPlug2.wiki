@@ -13,14 +13,10 @@ iPlug2 uses pre-processor macros to select certain APIs and functionality at com
 * NO_IGRAPHICS: define this to build your plug-in without IGraphics UI.
 * IGRAPHICS_NANOVG: (default) use NanoVG as the IGraphics backend drawing API
 * IGRAPHICS_SKIA: use Skia as the IGraphics backend drawing API
-* IGRAPHICS_LICE: use LICE as the IGraphics backend drawing API
-* IGRAPHICS_CAIRO: use CAIRO as the IGraphics backend drawing API
-* IGRAPHICS_AGG: use Anti-Grain Geometry as the IGraphics backend drawing API
 
 * IGRAPHICS_GL | IGRAPHICS_METAL | IGRAPHICS_CPU
 
 * CONTROL_BOUNDS_COLOR=COLOR_WHITE : you can define this to change the color of control bounds when IGraphics::ShowControlBounds(true) is set (debug mode only). The default color is green. 
 * USE_IDLE_CALLS: if this is enabled as a preprocessor macro IGraphics::OnGUIIdle() will be called
 * IGRAPHICS_NO_CONTEXT_MENU: if this is enabled as a preprocessor macro right clicking control will mean IControl::CreateContextMenu() and IControl::OnContextSelection() do not function on right clicking control. VST3 provides contextual menu support which is hard wired to right click controls by default. You can add custom items to the menu by implementing IControl::CreateContextMenu() and handle them in IControl::OnContextSelection(). In non-VST 3 hosts right clicking will still create the menu, but it will not feature entries added by the host. 
-* IPLUG_JPEG_SUPPORT: Declare and include libjpeg files from WDL folder and lice jpg files if you need to load JPGs with IGRAPHICS_LICE
 * IGRAPHICS_DRAWFILL_DIRECT: SKIA can either draw primitives direct to the SkCanvas, or via IGraphics Paths. When IGRAPHICS_DRAWFILL_DIRECT drawing may be more efficient, but their might be some discrepancies when using IGraphics path transforms.
