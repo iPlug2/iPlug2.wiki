@@ -15,7 +15,7 @@
   * No dashed stroke
   * Only clips to rectangles
 * Fonts Glyphs wiggle on resize
-* Fonts are look blurry on resize on low DPI screens
+* Fonts are blurry on resize on low DPI screens
 * SVG drawing can look bad at small sizes (see e.g. tiger)
 * no longer maintained
 
