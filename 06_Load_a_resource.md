@@ -9,17 +9,18 @@ These steps use a bitmap as an example, but the same approach applies for fonts 
 ```
 3. On macOS/iOS the file will be automatically copied to the "bundle", e.g. the .vst or .component, when you compile.
    When compiling for the web the resource will be automatically packaged.
+
    On Windows, there is an extra step. You need to use Visual Studio to edit the file `MyPlugin/resources/main.rc`. You can also use a text editor if you know what you are doing.
 
-* select "View" -> "Resource View"
-* right click main.rc and select "Resource Includes...". If main.rc has a red cross, you need to make sure you don't have main.rc or resource.h open as a text file in Visual Studio.
-* In the "Compile-time directives" box at the bottom add your resource e.g.
+    * select "View" -> "Resource View"
+    * right click main.rc and select "Resource Includes...". If main.rc has a red cross, you need to make sure you don't have main.rc or resource.h open as a text file in Visual Studio.
+    * In the "Compile-time directives" box at the bottom add your resource e.g.
 
-```
-#include "..\config.h"
-ROBOTO_FN TTF ROBOTO_FN
-MYPNG_FN PNG MYPNG_FN
-```
+   ```
+   #include "..\config.h"
+   ROBOTO_FN TTF ROBOTO_FN
+   MYPNG_FN PNG MYPNG_FN
+   ```
 
 4. Load Bitmap in the Layout Func (MyPlugin.cpp constructor)
 ```
