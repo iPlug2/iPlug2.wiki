@@ -30,5 +30,5 @@ No. The more developers trying to make things work with iPlug2, the more testing
 
 ### How can I help?
 
-You can help us by reporting issues, fixing bugs, making pull requests, adding missing documentation. You can also really help by sponsoring the project (even just a small amount per month), because that means @olilarkin can spend less time doing other things to pay the bills.
+You can help us by reporting issues, fixing bugs, making pull requests, adding missing documentation. You can also really help by sponsoring the project (even just a small amount per month).
 
