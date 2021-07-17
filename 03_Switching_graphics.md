@@ -49,3 +49,7 @@ index 923dfe067..81ea0a18e 100644
      <EXTRA_RELEASE_DEFS />
      <EXTRA_TRACER_DEFS />
 ```
+
+# Using GL3 on windows
+
+If you want to use GL3 on windows you need to change the include path in your project's .props file for the GLAD loader to point to the GLAD_GL3_PATHS, e.g. change this line: https://github.com/iPlug2/iPlug2/blob/master/Examples/IPlugEffect/config/IPlugEffect-win.props#L22
