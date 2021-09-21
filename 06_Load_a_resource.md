@@ -26,3 +26,7 @@ These steps use a bitmap as an example, but the same approach applies for fonts 
 ```
 const IBitmap bitmap1 = pGraphics->LoadBitmap(MYPNG_FN, 1/* num frames*/);
 ```
+
+You can also convert resources to binary files using Scripts/bin2c.py
+
+```bin2c.py roboto.cpp roboto.hpp Roboto-Regular.ttf ROBOTO_REGULAR```
