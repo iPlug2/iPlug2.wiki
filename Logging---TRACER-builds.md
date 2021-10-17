@@ -35,3 +35,4 @@ each line is a call to Trace() and the elements are
 
 [THREAD_ID:FUNCTION_NAME:LINE]EXTRA_INFO, where EXTRA_INFO is what is specified in the fmtStr and subsequent arguments to Trace().
 
+* on Windows, the log will be written to your Desktop, and you can also use the ```tail -f``` command in a git-bash terminal.
