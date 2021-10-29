@@ -10,7 +10,7 @@ You need to have the followings hardware/tools installed:
 - [Latest Git for macOS](https://git-scm.com)
 - [An Apple developer account]( https://developer.apple.com). This is essential nowadays, for [notarizing](https://developer.apple.com/documentation/xcode/notarizing_macos_software_before_distribution?language=objc)
 - [Python 3.x](https://www.python.org)
-- On macOS Monterey (macOS12), you will need to install php. You can do this via [homebrew](https://brew.sh/).
+- On macOS Monterey (macOS12), you will need to install php. You can do this via [homebrew](https://brew.sh/). ```brew install php```
 
 Other useful tools are:
 
