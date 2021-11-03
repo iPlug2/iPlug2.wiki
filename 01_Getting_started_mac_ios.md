@@ -57,7 +57,11 @@ $ cd iPlug2/Examples/IPlugInstrument
 $ open IPlugInstrument.xcworkspace
 ```
 
-This will open the Xcode workspace, which encapsulates two Xcode "Projects", one for macOS and one for iOS. If you are not interested in iOS development, you can delete that project from the workspace if you like. Each Xcode project features multiple "Targets" for the different plug-in formats that are supported on macOS or iOS. These targets are linked with "Schemes" which are what you use to choose which target to build. To start, let's build the **macOS-APP** scheme, which is a standalone application with audio and MIDI I/O. Select **macOS-APP** as the active scheme in the top right hand corner of the Xcode interface, then click the play icon or press Command-R to build and run the app. You may need to confirm some permissions on launch and change the Audio/MIDI settings in the preferences dialog in order to be able to play/hear anything. 
+This will open the Xcode workspace, which encapsulates two Xcode "Projects", one for macOS and one for iOS. If you are not interested in iOS development, you can delete that project from the workspace if you like. Each Xcode project features multiple "Targets" for the different plug-in formats that are supported on macOS or iOS. These targets are linked with "Schemes" which are what you use to choose which target to build. To start, let's build the **macOS-APP** scheme, which is a standalone application with audio and MIDI I/O. Select **macOS-APP** as the active scheme in the top right hand corner of the Xcode interface, then click the play icon or press Command-R to build and run the app. 
+
+You might get an error `No account for team "686EDA2T8T". Add a new account in the Accounts preference pane or verify that your accounts have valid credentials.` 686EDA2T8T is my Apple developer team ID. Unfortunately it is necessary for you to change this manually. You can do so in the "Signing & Capabilities page" for the target. You may need an apple developer account to get a team ID that lets you code sign app binaries that run on a real device.
+
+Once, you have build the app and it is running, you may need to confirm some permissions on launch and change the Audio/MIDI settings in the preferences dialog in order to be able to play/hear anything. 
 
 Now you have built the app, try building a VST3 plug-in. Select the macOS-VST3 scheme in the active scheme menu and build it. If you don't have Reaper64 installed in /Applications, you can edit the scheme to choose a different debug executable.
 
