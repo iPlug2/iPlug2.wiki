@@ -10,7 +10,6 @@ iPlug 2 makes use of the following 3rd party libraries, some of which are opt-in
 * RTMidi https://www.music.mcgill.ca/~gary/rtmidi (MIT)
 * Yoga https://github.com/facebook/yoga (MIT)
 * Skia https://skia.org (BSD 2)
-* Dear ImGui https://github.com/ocornut/imgui (MIT)
 * Faust https://github.com/grame-cncm/faust (GPL2)
 * nlohmann/json https://github.com/nlohmann/json (MIT)
 
