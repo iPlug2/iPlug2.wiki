@@ -66,7 +66,7 @@ Now you have built the app, try building a VST3 plug-in. Right-click **IPlugInst
 
 Navigate to `C:\Program Files\Common Files\VST3` in explorer and right click, selecting "Properties". On the "Security" tab, give the group "Users" full control. Hopefully now you can build the VST3 project and it will launch Reaper, loading a project including the plug-in.
 
-**OPTIONAL:** If you want to debug with a host other than Reaper, you need update the file `iPlug2\common-win.props` which contains global configuration data that is shared by all the Visual Studio projects. There is a script to help you modify this file in order to select some from some common DAWs. You can choose different options for 32 bit and 64 bit debugging.
+**OPTIONAL:** If you want to debug with a host other than Reaper, you need update the file `iPlug2\common-win.props` which contains global configuration data that is shared by all the Visual Studio projects. There is a script to help you modify this file in order to select some from some common DAWs. You can choose different options for 32 bit and 64 bit debugging, and for VST2 and VST3 plug-ins. If the predefined paths in the script don't match the locations where you installed the .exe that you want to use for debugging, you can also just manually edit common-win.props, either in Visual Studio or in a text editor.
 
 ```
 oli@BEAST MSYS ~/Dev
