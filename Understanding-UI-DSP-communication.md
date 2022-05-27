@@ -11,3 +11,4 @@ Let's start with what happens with a VST2 plug-in when a parameter is changed fr
   * [IGEditorDelegate::SendParameterValueFromDelegate()](https://github.com/iPlug2/iPlug2/blob/41e189321852d4db799aea7609b1484ba190f1d9/IGraphics/IGraphicsEditorDelegate.cpp#L115) called
   * For all controls that are linked to the paramIdx (IControls::mVals includes paramIdx)
     * IControl::SetValueFromDelegate() is called with the corresponding valIdx
+  * [IEditorDelegate::SendParameterValueFromDelegate() is called](https://github.com/iPlug2/iPlug2/blob/41e189321852d4db799aea7609b1484ba190f1d9/IGraphics/IGraphicsEditorDelegate.cpp#L123), which in turn called IEditorDelegate::OnParamChangeUI() on main thread
