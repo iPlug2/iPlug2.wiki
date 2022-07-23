@@ -1,4 +1,4 @@
-The default graphics back-end in iPlug2 is currently [NanoVG](https://github.com/memononen/nanovg), but [SKIA](https://skia.org) is the preferred option. [Here](https://github.com/iPlug2/iPlug2/wiki/IGraphics-backend-comparison) are some comparisons of the different options.
+The default graphics back-end in iPlug2 is [NanoVG](https://github.com/memononen/nanovg), but [SKIA](https://skia.org) is another option. [Here](https://github.com/iPlug2/iPlug2/wiki/IGraphics-backend-comparison) are some comparisons of the different options.
 
 SKIA is a big library that is hard to build, but we build static libs in the cloud which can be downloaded using a script. Please follow the [instructions](https://github.com/iPlug2/iPlug2/tree/master/Dependencies) in the Dependencies folder.
 
