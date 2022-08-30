@@ -111,3 +111,5 @@ It's important that the project has the same relationship to the rest of the iPl
 You now know the basics of setting up iPlug2 on macOS. :-)
 
 To build for iOS the process is much the same. Select the **iOS-APP with AUv3** scheme and build it. In order to install it on a device you will need to have an Apple developer account set up, and you will need to select your "Team" in the "Signing & Capabilities" panel for each of the targets in the iOS Xcode project.
+
+If you want to build the AUv3 target on and debug your AUv3 on the iOS simulator, you need to have a host on the simulator. Since you can’t get e.g. Garageband or AUM on the simulator, your best bet is to build [the Apple AUv3 hosting example](https://developer.apple.com/documentation/audiotoolbox/audio_unit_v3_plug-ins/incorporating_audio_effects_and_instruments?language=objc) and use that.
