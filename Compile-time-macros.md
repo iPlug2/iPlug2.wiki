@@ -15,7 +15,6 @@ iPlug2 uses pre-processor macros to select certain APIs and functionality at com
 * IGRAPHICS_SKIA: use Skia as the IGraphics backend drawing API
 * IGRAPHICS_FREETYPE: use Freetype rather than sttb_truetype when using IGRAPHICS_NANOVG
 * IGRAPHICS_GL2 | IGRAPHICS_GL3 | IGRAPHICS_METAL | IGRAPHICS_CPU
-* IGRAPHICS_NO_SKIA_SVG - don't link SKIA's svg support (which increases your binary size)
 
 * CONTROL_BOUNDS_COLOR=COLOR_WHITE : you can define this to change the color of control bounds when IGraphics::ShowControlBounds(true) is set (debug mode only). The default color is green. 
 * USE_IDLE_CALLS: if this is enabled as a preprocessor macro IGraphics::OnGUIIdle() will be called
