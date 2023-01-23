@@ -27,13 +27,13 @@ Personally I like to keep my programming projects in a sub-folder of my macOS us
 
 The exact path is not important, but I'd advise a short path if possible without any spaces in the folder names. In order to set up iPlug2 in this location, first create the `Dev` folder in Finder. You can now clone the iPlug2 repo using git. You can also download a .zip file from [here](https://github.com/iPlug2/iPlug2/archive/master.zip), but it's recommended that you clone using git in order to easily stay up to date with upstream changes.
 
-```
+```bash
 $ git clone https://github.com/iPlug2/iPlug2.git
 ```
 
 After it has checked-out the repository you will have the iPlug2 folder with the source code inside. We could jump in now and build an example, but if we want to build e.g. a VST3 plug-in we need to download the VST3 SDK and put it in the correct place for the iPlug2 projects to find it. iPlug2 includes some scripts to help with downloading of dependencies. NOTE: The AAX SDK and the VST2 SDK are not in the public domain, so if you want to build those formats you need to have access to those SDKs and place them in the `iPlug2/Dependencies/IPlug` folders manually.
 
-```
+```bash
 $ cd iPlug2/Dependencies/IPlug
 $ ./download-iplug-sdks.sh
 ```
@@ -41,7 +41,7 @@ $ ./download-iplug-sdks.sh
 The last line executes the script to download the VST3 SDK and put it in the correct place.
 Whilst we are here, we can also download some pre-built static libraries using another script, that may be useful at a later stage (for example if you want to try and use a [different graphics-backend](https://github.com/iPlug2/iPlug2/wiki/03_Switching_graphics) than the default).
 
-```
+```bash
 $ cd iPlug2/Dependencies/
 $ ./download-prebuilt-libs.sh
 ```
@@ -52,7 +52,7 @@ Note that the dependencies folders include README.md files which explain the con
 
 The **Examples** folder contains many projects that you should now be able to compile. Let's open and compile the **IPlugInstrument** example.
 
-```
+```bash
 $ cd iPlug2/Examples/IPlugInstrument
 $ open IPlugInstrument.xcworkspace
 ```
@@ -69,7 +69,7 @@ Before we move on to making our own project, let's tweak the **IPlugInstrument**
 
 Find the following line of code (around line 27):
  
-```
+```cpp
 pGraphics->AttachPanelBackground(COLOR_GRAY);
 ```
 
@@ -83,14 +83,14 @@ All the iPlug2 example projects can be used as templates for new projects. A pyt
 
 In this case, we will create project called **MyNewPlugin** based on the **IPlugEffect** project, which is the simplest iPlug2 example - just a volume control. The following commands can be used to do that. You can replace **MyManufacturerName** with your company name, which should not include spaces.
 
-```
+```bash
 $ cd iPlug2/Examples
 python duplicate.py IPlugEffect MyNewPlugin MyManufacturerName
 ```
     
 Now we have a new folder **MyNewPlugin**, with Xcode projects (and Visual Studio projects for windows) already set up so we can compile straight away. Before we do that though, let's initialise a git repository for our new project, add all the files and make an initial commit.
 
-```
+```bash
 $ cd iPlug2/Examples/MyNewPlugin 
 git init .
 git add *
@@ -101,7 +101,7 @@ Now everything is under version control, any changes can be reverted, which is a
 
 You should now open your new project...
 
-```
+```bash
 $ cd iPlug2/Examples/MyNewPlugin
 $ open MyNewPlugin.xcworkspace
 ```
