@@ -4,7 +4,7 @@ The following commands show roughly what is necessary to set this up.
 
 An example of such a setup can be found here: https://github.com/iPlug2/iPlug2OOS. You can use that as the basis for an OOS iPlug2 project
 
-```
+```bash
 mkdir MyNewPlugin
 cd MyNewPlugin
 git init
