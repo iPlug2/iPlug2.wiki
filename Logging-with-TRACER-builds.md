@@ -15,8 +15,10 @@ The functions that do the logging are defined in [IPlugLogger.h](https://github.
 
 To get a generic log entry, you can add the macro [TRACE](https://github.com/iPlug2/iPlug2/blob/627f750fdf2725eae88864873352ade935ae2064/IPlug/IPlugLogger.h#L74) inside your code. If you need to log specific information, you can use the [Trace()](https://github.com/iPlug2/iPlug2/blob/627f750fdf2725eae88864873352ade935ae2064/IPlug/IPlugLogger.h#L87) macro explicitly with a printf style format string, e.g. These are macros, because in non-tracer builds they are #ifdef'd out (the print statement is removed from the compilation completely).
 
-`Trace("IGraphics::OnKeyUp", __LINE__, "x:%0.2f, y:%0.2f, key:%s",
-        x, y, key.utf8);`
+```cpp
+Trace("IGraphics::OnKeyUp", __LINE__, "x:%0.2f, y:%0.2f, key:%s",
+        x, y, key.utf8);
+```
 
 ## Viewing Logs
 
@@ -24,7 +26,7 @@ If you define ```TRACETOSTDOUT``` globally, the Trace() calls will be shown in t
 
 * on macOS, the text file is written to your user folder. You can inspect the latest lines written to the textfile, using the "tail" command in the terminal e.g. ```tail -f ~/IPlugLog.txt```
 
-```
+```bash
 oli@mbp iPlug2 % tail -f ~/IPlugLog.txt
 [0:VSTDispatcher:312]53(__effIdleDeprecated):0:0
 [0:VSTDispatcher:312]19(effEditIdle):0:0
