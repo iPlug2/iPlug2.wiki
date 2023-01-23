@@ -28,7 +28,7 @@ These steps use a bitmap as an example, but the same approach applies for fonts 
 const IBitmap bitmap1 = pGraphics->LoadBitmap(MYPNG_FN, 1/* num frames*/);
 ```
 
-# BAKING-IN BINARY RESOURCES
+# Baked-in Binary Resources
 
 You can also convert resources to binary files using `Scripts/bin2c.py`. This has the advantage of making the resource instantly portable (you don't need to add it manually to your windows rc file etc, and also hiding the resource from the macOS bundle.
 
