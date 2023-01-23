@@ -20,7 +20,9 @@ public:
 
 In order to attach the control to the graphics context, you need to call pGraphics->AttachControl() in the layout function. The instance of the control is created with the **new** keyword. The IGraphics context takes ownership of the control, so you don't need to call **delete** to free the memory when the GUI is closed (that is done for you).
 
-`pGraphics->AttachControl(new MyControl(b.GetCentredInside(100)));`
+```cpp
+pGraphics->AttachControl(new MyControl(b.GetCentredInside(100)));
+```
 
 To make it respond to mouse clicks, you can override [IControl::OnMouseDown()](https://iplug2.github.io/iPlug2/class_i_control.html#a4bf75d9b7be5d293b801b65c8834295e). In this example I have made the color a member variable, that gets randomized each time the control is clicked. In order to make the control get redrawn we need to call [IControl::SetDirty()](https://iplug2.github.io/iPlug2/class_i_control.html#af8c805c09b1a89f44aec43026fcb1fe7) after we have updated mColor.
 
