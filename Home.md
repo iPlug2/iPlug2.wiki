@@ -10,7 +10,7 @@ If you're new to iPlug2, check out the getting started tutorial for [macOS](http
 
 Here are some links to other places where you can find info...
 
-[iPlug 2 API docs](https://iplug2.github.io/iPlug2)
+[iPlug 2 API docs](https://iplug2.github.io/docs)
 
 [Skia API docs](https://skia.org/user/api/)
 
