@@ -8,7 +8,7 @@ Each setting should be defined using a C macro definition.
 
 E.g.
 
-`#define PLUG_NAME "IPlugEffect "`
+`#define PLUG_NAME "IPlugEffect"`
 
 ## Basic Plugin Settings
 
