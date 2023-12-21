@@ -24,7 +24,7 @@ The name of the plugin manufacturer as a const char string (surrounded by quotes
 
 e.g. "AcmeInc"
 
-### PLUG_VERSION_HEX 0x00010000
+### PLUG_VERSION_HEX
 
 The plugin version as a hexidecimal number with 4 hexidemical digits for the main version, and two for revision numbers
 
@@ -45,6 +45,8 @@ e.g. 'Ipef'
 ### PLUG_MFR_ID
 
 A four character unique manufacturer identifier surrounded by quote marks
+
+e.g. 'Acme'
 
 ### PLUG_URL_STR
 
@@ -68,9 +70,7 @@ e.g. "Copyright 2020 Acme Inc"
 
 The class name for the plugin (N.B. this should not be in quotes)
 
-e.g. 
-
-IPlugEffect
+e.g. IPlugEffect
 
 ## Bundle Settings
 
