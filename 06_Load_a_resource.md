@@ -35,3 +35,45 @@ You can also convert resources to binary files using `Scripts/bin2c.py`. This ha
 ```bash
 bin2c.py roboto.cpp roboto.hpp Roboto-Regular.ttf ROBOTO_REGULAR
 ```
+
+This gives you a header file and a .cpp file, which you need to add to your iPlug2 project/targets. The header looks something like this...
+
+```c++
+#pragma once
+
+#include <stdint.h>
+
+#ifndef RESOURCE_T_DEFINED
+#define RESOURCE_T_DEFINED
+struct resource_t {
+  resource_t(const char* name, const uint8_t* data, uint32_t size) : name(name), data(data), size(size) {}
+  const char* name; const uint8_t* data; const uint32_t size;
+};
+#endif
+
+extern const uint8_t ROBOTO_REGULAR[145348];
+extern const int ROBOTO_REGULAR_length;
+```
+
+You can then load the font like this:
+
+```c++
+  pGraphics->LoadFont("Roboto-Regular", (void*) ROBOTO_REGULAR, ROBOTO_REGULAR_length);
+```
+
+# Inlining SVGs
+
+Lastly for SVGs you can inline the SVG code in your C++ code. You need to make sure the svg code doesn't use double quotes.
+
+```c++
+    static const char* mySVG = R"(<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+    <!DOCTYPE svg PUBLIC '-//W3C//DTD SVG 1.1//EN' 'http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd'>
+    <svg width='100px' height='100px' viewBox='0 0 1024 1024' version='1.1' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' xml:space='preserve' xmlns:serif='http://www.serif.com/' style='fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;'>
+    // YOUR SVG
+    </svg>
+    )";
+    
+    auto svg = pGraphics->LoadSVG("MySVG", (const void*) mySVG, strlen(mySVG), "px", 72.f);
+    pGraphics->AttachControl(new ISVGControl(b, svg));
+  };
+```
