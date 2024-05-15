@@ -16,4 +16,6 @@ Here are some links to other places where you can find info...
 
 [Steinberg's VST3 docs](https://steinbergmedia.github.io/vst3_doc/vstinterfaces/index.html)
 
+[CLAP landing page](https://cleveraudio.org/)
+
 [Oli's plug-in dev notes](https://gist.github.com/olilarkin/8f378d212b0a59944d84f9f47061d70f)
