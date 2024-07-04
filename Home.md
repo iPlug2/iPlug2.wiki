@@ -1,7 +1,5 @@
 ## Welcome to the iPlug2 wiki!
 
-iPlug2 is a work in progress and documentation is sadly at the back of the queue.
-
 If you're new to iPlug2, check out the getting started tutorial for [macOS](https://github.com/iPlug2/iPlug2/wiki/01_Getting_started_mac_ios) or [Windows](https://github.com/iPlug2/iPlug2/wiki/02_Getting_started_windows).
 
 
