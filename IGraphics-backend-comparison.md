@@ -8,7 +8,7 @@
 * Works on iOS
 * Metal back end can be used on iOS with e.g. MTKTextureLoader and compressed textures
 ## Not so good things
-* Uses a lot of memory, especially on Windows
+* Uses a lot of memory, especially on Windows, and when resizing RAM usage temporarily increases a lot
 * GPU drivers vary a lot (MTL back-end doesn't work on macOS < 10.11, GL support on windows is flaky)
 * Limited API
   * Gradients limited to two stop only and poor quality
