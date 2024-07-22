@@ -10,7 +10,7 @@ Here are some links to other places where you can find info...
 
 [iPlug 2 API docs](https://iplug2.github.io/docs)
 
-[Skia API docs](https://skia.org/user/api/)
+[Skia API docs](https://skia.org/docs/)
 
 [Steinberg's VST3 docs](https://steinbergmedia.github.io/vst3_doc/vstinterfaces/index.html)
 
