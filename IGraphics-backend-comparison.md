@@ -6,7 +6,7 @@
 * Allows using shaders, integration of GL drawing etc
 * Metal and GL/GLES back-ends
 * Works on iOS
-* Metal back end can be used on iOS with e.g. MTKTextureLoader and compressed textures
+* Metal backend can be used on iOS with e.g. MTKTextureLoader and compressed textures
 ## Not so good things
 * Uses a lot of memory, especially on Windows, and when resizing RAM usage temporarily increases a lot
 * GPU drivers vary a lot (MTL back-end doesn't work on macOS < 10.11, GL support on windows is flaky)
