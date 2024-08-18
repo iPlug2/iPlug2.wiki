@@ -5,7 +5,7 @@ You should have at least a basic knowledge of C++, familiarity with git version 
 You need to have the followings tools installed:
  
 - [Git for windows](https://gitforwindows.org) - for version control
-- [Visual Studio Community 2019 with C++](https://visualstudio.microsoft.com/vs/features/cplusplus) - Free C++ IDE
+- [Visual Studio Community 2022 with C++](https://visualstudio.microsoft.com/vs/features/cplusplus) - Free C++ IDE
 - [Python 3.x](https://www.python.org) - Tick the box to add the python.exe location to your PATH environment variable, so that it is easily accessible in a command line prompt.
 
 Other useful tools are:
