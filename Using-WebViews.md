@@ -24,5 +24,5 @@ Check out the following examples to see different approaches for doing your WebU
 
 To use web content in part of your iPlug2 IGraphics UI, you can use the [IWebViewControl](https://iplug2.github.io/docs/class_i_web_view_control.html) which inherits from [IWebView.](https://iplug2.github.io/docs/class_i_web_view.html)
 
-Check out the [OSCEditor example](https://github.com/iPlug2/iPlug2/tree/master/Examples/IPlugOSCEditor) to see how that works.
+Check out the [IPlugOSCEditor example](https://github.com/iPlug2/iPlug2/tree/master/Examples/IPlugOSCEditor) to see how that works.
 
