@@ -13,7 +13,7 @@ Here are a few videos to check out:
 
 iPlug2's WebView interface is defined in the [IPlug/Extras/IWebView.h](https://iplug2.github.io/docs/class_i_web_view.html) header.
 
-If you are going to use a WebView for your whole UI (not using IGraphics), you will want to use the [IWebViewEditorDelegate](https://iplug2.github.io/docs/class_web_view_editor_delegate.html) which inherits from [IWebView.](https://iplug2.github.io/docs/class_i_web_view.html). This is done by setting the preprocessor macros `NO_IGRAPHICS` and `WEBVIEW_EDITOR_DELEGATE` like [this](https://github.com/iPlug2/iPlug2/blob/bdeb81205f2ee3bf9b055a38ebdbc4658b505f0d/Examples/IPlugWebUI/config/IPlugWebUI-mac.xcconfig#L27)
+If you are going to use a WebView for your whole UI (not using IGraphics), you will want to use the [IWebViewEditorDelegate](https://iplug2.github.io/docs/class_web_view_editor_delegate.html) which inherits from [IWebView.](https://iplug2.github.io/docs/class_i_web_view.html). This is done by setting the preprocessor macros `NO_IGRAPHICS` and `WEBVIEW_EDITOR_DELEGATE` like [this] and removing any IGraphics code from your project. It might be easier to start by cloning an example. (https://github.com/iPlug2/iPlug2/blob/bdeb81205f2ee3bf9b055a38ebdbc4658b505f0d/Examples/IPlugWebUI/config/IPlugWebUI-mac.xcconfig#L27)
 
 Check out the following examples to see different approaches for doing your WebUI:
 * [IPlugWebUI example](https://github.com/iPlug2/iPlug2/tree/master/Examples/IPlugWebUI)
